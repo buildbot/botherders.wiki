@@ -1,1 +1,1 @@
-Welcome to the botherders wiki!
+https://github.com/buildbot/botherders/assets/172884676/51ae707e-a0ec-48fe-8b18-19a995771e7a
